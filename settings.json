@@ -1,7 +1,7 @@
 {
-    "host": "name.aternos.me",
-    "port": "99999",
+    "host": "Dinosaurs658.aternos.me",
+    "port": "15255",
     "username": "MinecraftBot",
-    "edition": "java",
-    "javaVersion": "1.21.11"
+    "edition": "Bedrock",
+    "BedrockVersion": "26.66.1"
 }
