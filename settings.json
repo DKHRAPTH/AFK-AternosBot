@@ -1,7 +1,7 @@
 {
-    "host": "name.aternos.me",
-    "port": "99999",
-    "username": "MinecraftBot",
+    "host": "priyangshu91.aternos.me",
+    "port": "22459",
+    "username": "GGBot",
     "edition": "java",
     "javaVersion": "1.21.11"
 }
